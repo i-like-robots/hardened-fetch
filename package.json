@@ -25,13 +25,13 @@
     }
   },
   "scripts": {
-    "lint": "eslint .",
+    "build": "pkgroll",
     "type-check": "tsc --noEmit",
-    "format": "prettier --write '**/*.{ts,tsx,js,cjs,mjs,jsx,json,yml}'",
+    "lint": "biome lint $([ $CI ] && echo '' || echo '--write')",
+    "format": "biome format $([ $CI ] && echo '' || echo '--write')",
     "spec": "tsx --test --test-reporter spec src/*.spec.ts",
     "verify": "npm run lint && npm run type-check && npm run format",
     "test": "npm run verify && npm run spec",
-    "build": "pkgroll",
     "prepublishOnly": "npm run test && npm run build",
     "prepare": "husky"
   },
@@ -49,15 +49,13 @@
     "simple-rate-limited-queue": "^1.2.0"
   },
   "devDependencies": {
-    "@types/node": "^20.14.8",
-    "eslint": "^9.38.0",
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.6",
-    "lint-staged": "^16.2.6",
-    "pkgroll": "^2.0.1",
-    "prettier": "^3.7.0",
-    "tsx": "^4.21.0",
-    "typescript-eslint": "^8.51.0",
-    "undici": "^5.28.1"
+    "lint-staged": "^17.7.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "undici": "^8.14.0"
   },
   "engines": {
     "node": ">= 20.0.0"

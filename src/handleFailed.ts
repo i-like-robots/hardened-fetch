@@ -15,9 +15,13 @@ const NETWORK_ERROR_CODES = new Set([
   'ETIMEDOUT',
 ])
 
-const backoff = (retries: number) => Math.pow(retries + 1, 2) * 1000
+const backoff = (retries: number) => (retries + 1) ** 2 * 1000
 
-export function handleFailed(options: Options, error: unknown, retries: number): number | void {
+export function handleFailed(
+  options: Options,
+  error: unknown,
+  retries: number
+): number | undefined {
   if (retries >= options.maxRetries) {
     return
   }
