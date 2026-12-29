@@ -16,11 +16,11 @@ export interface RequestOptions {
 
 export interface ThrottleOptions extends RateLimitedQueueOptions {
   /** The maximum number of concurrent requests in progress */
-  maxInProgress: Infinity
+  maxInProgress: number
   /** The maximum number of requests to execute per time interval. */
-  maxPerInterval: 10
+  maxPerInterval: number
   /** The length of each time interval in milliseconds. */
-  intervalLength: 1_000
+  intervalLength: number
 }
 
 export interface RetryOptions {
