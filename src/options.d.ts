@@ -1,23 +1,10 @@
 import type { Options as RateLimitedQueueOptions } from 'simple-rate-limited-queue'
 
 export type RateLimitHeader =
-  | 'Retry-After'
-  | 'RateLimit-Reset'
-  | 'X-RateLimit-Reset'
-  | 'X-Rate-Limit-Reset'
-  | string
+  'Retry-After' | 'RateLimit-Reset' | 'X-RateLimit-Reset' | 'X-Rate-Limit-Reset' | string
 
 export type HTTPMethods =
-  | 'CONNECT'
-  | 'DELETE'
-  | 'GET'
-  | 'HEAD'
-  | 'OPTIONS'
-  | 'PATCH'
-  | 'POST'
-  | 'PUT'
-  | 'TRACE'
-  | string
+  'CONNECT' | 'DELETE' | 'GET' | 'HEAD' | 'OPTIONS' | 'PATCH' | 'POST' | 'PUT' | 'TRACE' | string
 
 export interface RequestOptions {
   /** A base URL to prepend to each request. */

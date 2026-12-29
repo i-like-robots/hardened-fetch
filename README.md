@@ -42,17 +42,17 @@ Creates a new Hardened Fetch client.
 
 Constructor Options:
 
-| Name                | Type          | Description                                                                                              |
-| ------------------- | ------------- | -------------------------------------------------------------------------------------------------------- |
-| `baseUrl`           | `string`      | A base URL to prepend to each request, optional.                                                         |
-| `defaultHeaders`    | `HeadersInit` | Default headers to add to each request, optional.                                                        |
-| `maxInProgress`     | `number`      | The maximum number of concurrent requests in progress.                                                   |
-| `maxPerInterval`    | `number`      | The maximum number of requests to execute per time interval.                                             |
-| `intervalLength`    | `number`      | The length of each time interval in milliseconds.                                                        |
-| `maxRetries`        | `number`      | Number of retry attempts for failed requests.                                                            |
-| `doNotRetryMethods` | `string[]`    | List of HTTP methods that will not trigger a retry attempt.                                              |
-| `doNotRetryCodes`   | `number[]`    | List of HTTP status codes that will not trigger a retry attempt.                                         |
-| `rateLimitHeaders`  | `string[]`    | The names of the rate limit reset headers to lookup.                                                     |
+| Name                | Type          | Description                                                      |
+| ------------------- | ------------- | ---------------------------------------------------------------- |
+| `baseUrl`           | `string`      | A base URL to prepend to each request, optional.                 |
+| `defaultHeaders`    | `HeadersInit` | Default headers to add to each request, optional.                |
+| `maxInProgress`     | `number`      | The maximum number of concurrent requests in progress.           |
+| `maxPerInterval`    | `number`      | The maximum number of requests to execute per time interval.     |
+| `intervalLength`    | `number`      | The length of each time interval in milliseconds.                |
+| `maxRetries`        | `number`      | Number of retry attempts for failed requests.                    |
+| `doNotRetryMethods` | `string[]`    | List of HTTP methods that will not trigger a retry attempt.      |
+| `doNotRetryCodes`   | `number[]`    | List of HTTP status codes that will not trigger a retry attempt. |
+| `rateLimitHeaders`  | `string[]`    | The names of the rate limit reset headers to lookup.             |
 
 All of the options and their defaults are shown below:
 

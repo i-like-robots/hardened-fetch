@@ -1,4 +1,5 @@
 ---
+
 name: Bug report
 about: Create a report to help us improve
 title: ''
@@ -21,9 +22,9 @@ A description of what you expected to happen.
 
 Steps to reproduce the problem:
 
-1. 
-2. 
-3. 
+1.
+2.
+3.
 
 ## Example and screenshots
 

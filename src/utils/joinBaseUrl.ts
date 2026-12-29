@@ -3,5 +3,5 @@ export function joinBaseUrl(path: string, baseUrl?: string): string {
     return path
   }
 
-  return [baseUrl, path].map((part) => part.replace(/^\/|\/$/, '')).join('/')
+  return [baseUrl, path].map(part => part.replace(/^\/|\/$/, '')).join('/')
 }
